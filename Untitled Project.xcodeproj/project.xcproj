@@ -11,7 +11,7 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "Untitled Project", "target-membership": [ "Untitled Project" ] },
+    { "kind": "folder", "path": "CarPooling", "target-membership": [ "Untitled Project" ] },
     {
       "kind": "group",
       "name": "Products",
